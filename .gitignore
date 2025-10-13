@@ -1,0 +1,79 @@
+# ---- OS junk ----
+.DS_Store
+Thumbs.db
+
+# ---- VS Code ----
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+!.vscode/*.code-snippets
+
+# ---- Visual Studio/JetBrains (just in case) ----
+.vs/
+.idea/
+*.sln.iml
+_ReSharper*/
+*.DotSettings.user
+
+# ---- .NET build output ----
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+**/bin/
+**/obj/
+artifacts/
+TestResults/
+*.TestResults/
+*.trx
+*.coverage
+*.coveragexml
+
+# ---- Packages / NuGet ----
+packages/
+*.nupkg
+*.snupkg
+*.nuspec
+# If you restore packages to a global cache, you can keep the line below commented
+# .nuget/
+
+# ---- Publish / temp ----
+PublishProfiles/
+*.pubxml
+*.pubxml.user
+*.tmp
+*.temp
+~$*
+
+# ---- User-specific files ----
+*.user
+*.userosscache
+*.suo
+*.swp
+*.sln.docstates
+
+# ---- Logs ----
+*.log
+*.svclog
+
+# ---- Build artifacts (common) ----
+*.exe
+*.dll
+*.pdb
+*.mdb
+
+# ---- Entity Framework / tooling ----
+appsettings.Development.json
+# If you *do* want to commit dev settings, remove the line above.
+
+# ---- Azure Functions (local secrets) ----
+local.settings.json
+
+# ---- SQLite / LiteDB temp files ----
+*.db-shm
+*.db-wal
+
+# ---- Rider / Coverlet / others ----
+.coverage
+coverage/
