@@ -1,0 +1,171 @@
+/* Reset some default browser styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body and layout styles */
+body {
+    font-family: 'Helvetica Neue', sans-serif;
+    line-height: 1.6;
+    background: url('my_art.jpg');
+    color: #333;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+/* Header styles: COMPLETELY DIFFERENT from previous */
+header {
+    background-color: transparent;
+    color: #fff;
+    padding: 60px 20px;
+    text-align: left;
+    border-bottom: 4px solid #ff6f61;
+    background: rgba(0, 0, 0, 0.7); /* Semi-transparent background over image */
+    border-radius: 0 0 8px 8px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+    margin-bottom: 30px;
+}
+
+header h1 {
+    font-family: 'Georgia', serif;
+    font-size: 3em;
+    letter-spacing: 2px;
+    font-weight: 700;
+    text-transform: uppercase;
+    margin-bottom: 10px;
+    color: violet;
+}
+
+header h2 {
+    font-family: 'Arial', sans-serif;
+    font-size: 1.8em;
+    letter-spacing: 1px;
+    font-weight: 300;
+    text-transform: none;
+    margin-bottom: 0;
+    color: lightgreen;
+}
+
+/* Footer styles */
+footer {
+    background-color: #232323;
+    color: white;
+    text-align: left; /* Align text to the left */
+    padding: 20px;
+    border-radius: 8px;
+    margin-top: auto;
+    box-shadow: 0 -4px 6px rgba(0, 0, 0, 0.1);
+    display: flex;
+    align-items: center; /* Vertically centers the text */
+}
+
+/* Main content styles */
+main {
+    background-color: rgba(255, 255, 255, 0.9);
+    padding: 40px;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    flex: 1;
+    margin-bottom: 20px;
+}
+
+/* Heading styles */
+h3 {
+    font-size: 1.5em;
+    margin-bottom: 10px;
+    color: #ff6f61;
+}
+
+/* Redesigning the list */
+ul {
+    margin-left: 0;
+    padding-left: 20px;
+    list-style: none;
+    margin-bottom: 30px;
+}
+
+ul li {
+    background-color: #ffe0e0;
+    color: #333;
+    padding: 12px;
+    margin-bottom: 10px;
+    border-radius: 6px;
+    display: flex;
+    align-items: center;
+    font-size: 1.2em;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+ul li::before {
+    content: "★";
+    color: #ff6f61;
+    font-weight: bold;
+    margin-right: 10px;
+}
+
+/* Link styling */
+a {
+    color: #ff6f61;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+section {
+  border: 1px solid #528bc5;     /* frame line */
+  border-radius: 5px;           /* rounded corners */
+  padding: 1.25rem;              /* space inside the frame */
+  margin-block: 1rem;            /* gap between sections */
+  background: #dbd0d0;              /* card look */
+  box-shadow: 0 1px 2px rgba(0,0,0,.04); /* subtle depth (optional) */
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+    header, footer {
+        padding: 20px;
+    }
+
+    main {
+        padding: 20px;
+    }
+
+    header h1 {
+        font-size: 2.2em;
+    }
+
+    header h2 {
+        font-size: 1.5em;
+    }
+
+    h3 {
+        font-size: 1.2em;
+    }
+
+    ul li {
+        font-size: 1em;
+        padding: 10px;
+    }
+}
+
+/* Paragraph styles */
+p {
+    font-family: 'Georgia', serif;
+    font-size: 1.2em;
+    line-height: 1.8;
+    color: #333;
+    margin-bottom: 20px;
+    text-align: justify;
+    padding: 10px 15px;
+    background-color: rgba(255, 255, 255, 0.8);
+    border-left: 4px solid #ff6f61;
+    border-radius: 6px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
