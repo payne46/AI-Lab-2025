@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Lista zadań</title>
+</head>
+
+<body>
+    <header>
+        <h1>Aplikacje Internetowe 2025 | Lab-b</h1>
+    </header>
+
+    <div class="app">
+      <h1>Lista zadań</h1>
+
+      <div class="search">
+        <label for="search" class="visually-hidden">Szukaj</label>
+        <input id="search" type="text" placeholder="Szukaj w zadaniach (min. 2 znaki)..." autocomplete="off">
+      </div>
+
+      <ul id="tasks" class="tasks" aria-live="polite"></ul>
+
+      <div id="empty" class="empty" hidden>Brak zadań. Dodaj pierwsze poniżej...</div>
+
+      <form id="add-form" class="add-form" novalidate>
+        <label for="new-text" class="visually-hidden">Treść zadania</label>
+        <input id="new-text" type="text" placeholder="Nowe zadanie..." maxlength="255" required>
+        <label for="new-due" class="visually-hidden">Termin (opcjonalnie)</label>
+        <input id="new-due" type="datetime-local" />
+        <button type="submit">Dodaj</button>
+        <div id="add-error" class="error" style="grid-column: 1 / -1;" hidden></div>
+      </form>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+
+</html>
