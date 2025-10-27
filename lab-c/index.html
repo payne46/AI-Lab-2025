@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Układanka z mapy</title>
+  <link rel="stylesheet" href="styles.css" />
+  <!-- Leaflet CSS -->
+  <link
+    rel="stylesheet"
+    href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+    integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY="
+    crossorigin=""
+  />
+</head>
+<body>
+  <header class="topbar">
+    <h1>Układanka z mapy</h1>
+    <div class="controls">
+      <button id="btnPermGeo" type="button">Zgoda: lokalizacja</button>
+      <button id="btnPermNoti" type="button">Zgoda: powiadomienia</button>
+      <button id="btnLoc" type="button">Moja lokalizacja</button>
+      <button id="btnCapture" type="button">Pobierz mapę</button>
+      <button id="btnRestart" type="button">Nowa układanka</button>
+    </div>
+  </header>
+
+  <main class="layout">
+    <section class="left">
+      <div class="panel">
+        <div class="info">
+          <strong>Współrzędne:</strong>
+          <span id="coords">–</span>
+        </div>
+        <div class="info">
+          <strong>Status:</strong>
+          <span id="status">Czekam na zrzut mapy…</span>
+        </div>
+        <div class="info">
+          <strong>Ułożone:</strong>
+          <span id="placed">0</span>/16
+        </div>
+      </div>
+      <div id="map" class="map"></div>
+      <p class="hint">Przybliż/oddal i przesuń mapę, potem kliknij „Pobierz mapę”.</p>
+    </section>
+
+    <section class="right">
+      <h2>Stół</h2>
+      <div id="desk" class="desk" aria-label="Stół z kawałkami" tabindex="0"></div>
+
+      <h2>Siatka docelowa (4×4)</h2>
+      <div id="board" class="board" aria-label="Siatka docelowa">
+        <!-- 16 slotów generowanych w JS dla większej kontroli; fallback statyczny poniżej -->
+        <noscript>
+          <!-- Jeśli JS wyłączony, pokaż miejsca -->
+          <div class="slot"></div><div class="slot"></div><div class="slot"></div><div class="slot"></div>
+          <div class="slot"></div><div class="slot"></div><div class="slot"></div><div class="slot"></div>
+          <div class="slot"></div><div class="slot"></div><div class="slot"></div><div class="slot"></div>
+          <div class="slot"></div><div class="slot"></div><div class="slot"></div><div class="slot"></div>
+        </noscript>
+      </div>
+    </section>
+  </main>
+
+  <!-- Leaflet JS -->
+  <script
+    src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+    integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo="
+    crossorigin="">
+  </script>
+  <!-- Opcjonalnie: zrzut z mapy (lepsze dla kafelków) -->
+  <script src="https://unpkg.com/leaflet-image/leaflet-image.js"></script>
+  <!-- Alternatywa: html2canvas (jeśli nie chcesz leaflet-image) -->
+  <script src="https://unpkg.com/html2canvas@1.4.1/dist/html2canvas.min.js"></script>
+
+  <script src="app.js"></script>
+</body>
+</html>
