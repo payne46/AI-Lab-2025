@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="pl">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width,initial-scale=1">
+        <link rel="stylesheet" href="style.css">
+        <title>Pogodynka</title>
+    </head>
+    <body>
+        <h1>Pogoda</h1>
+        <label for="cityInput">Wpisz miasto (np. Warszawa)</label>
+        <div class="row">
+            <input id="cityInput" type="text" placeholder="Miasto, np. Szczecin" />
+            <button id="getWeather">Szukaj...</button>
+        </div>
+        <div id="results" class="results" aria-live="polite"></div>
+        <script src="scripts.js"></script>
+    </body>
+</html>
